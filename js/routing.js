@@ -26,7 +26,7 @@ function loadPage() {
     page = "dashboard.html";
   }
 
-  fetch("/pages/" + page)
+  fetch("./pages/" + page)
     .then((response) => response.text())
     .then((data) => {
       dynamic.innerHTML = data;
