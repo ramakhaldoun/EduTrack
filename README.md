@@ -38,3 +38,7 @@ Then open the local address printed by the server. If you use the optional JSON 
 - `css/` — page and shared styles
 - `js/` — routing and interface behavior
 - `json/` — sample application data
+
+## Live Demo
+
+[Open the live demo](https://ramakhaldoun.github.io/EduTrack/)
