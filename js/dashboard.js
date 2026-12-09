@@ -8,7 +8,7 @@ var chartAttendance = null;
 var chartAbsences = null;
 var chartScatter = null;
 
-fetch("/json/db.json")
+fetch("./json/db.json")
   .then(function (response) {
     return response.json();
   })
